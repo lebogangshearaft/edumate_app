@@ -75,3 +75,4 @@ cd edumate-frontend && npm run dev
 If you prefer manual setup or need to understand the process, see:
 - [Backend Setup Guide](./edumate-backend/README.md)
 - [Detailed Setup Guide](./SETUP_GUIDE.md)
+"# Edumate" 
